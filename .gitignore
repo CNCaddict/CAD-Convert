@@ -21,3 +21,6 @@ __pycache__/
 
 # The standalone package, made by tools\package.cmd outside this folder, and its zip.
 CAD Convert.zip
+
+# Private part of the project memory (_ai/): details of the user's own models, kept off GitHub.
+_ai/private/
